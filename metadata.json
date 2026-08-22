@@ -1,0 +1,6 @@
+{
+  "name": "Remix3 🦖 JIRA JSON2XLS Extractor",
+  "description": "A browser-based tool to extract, flatten, and filter JSON data from JIRA ZIP archives into Excel reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
